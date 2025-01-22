@@ -16,6 +16,8 @@ Assets
   +- Audio
   |   +-- Ambiance
   |   +-- SFX
+  +- Plugins
+  |   +-- Packages
   +- Prefabs
   +- Resources
   |   +-- Fonts
