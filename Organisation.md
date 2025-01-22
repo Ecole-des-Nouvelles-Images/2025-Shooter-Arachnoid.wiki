@@ -42,7 +42,7 @@ Sur le moindre conflits, préférez **toujours** demander à un dev de les inspe
 ## La nomenclature
   - Utilisez autant que possible la convention de nomenclature **Unreal** pour vos assets.
     Si vous souhaitez ajouter et commit des assets de _"tests"_, considérez-là comme une assets _réelle_. 
-    Trouvez le dossier correspondant, mais rajoutez le suffixe **_TEST-prénom** pour la reconnaître, par exemple : `T_Robot_BC_TEST-charlie` ou `M_Room_TEST-charlie`.
+    Trouvez le dossier correspondant, mais rajoutez le suffixe `_TEST-prénom` pour la reconnaître, par exemple : `T_Robot_BC_TEST-charlie` ou `M_Room_TEST-charlie`.
   - Quelques assets sont sans conventions sur Unity, on vous propose donc cette petite liste :
     - Prefab : `P_`
     - Animation Clip : `A_`
@@ -65,7 +65,7 @@ Un sous-dossiers _**Dev**_ acceuillera toutes scènes prototypes ou qui servent 
 choisissez la prudence et faites une copie du prefab en rajoutant le suffixe `__CopyPrénom_` comme dans l'exemple suivant : `P_Player_CopyCharlie`.
 
 ## Plugins
-  - Plugins est dossier dédié aux assets externes, packages de systèmes (TextMeshPro, DOTween). Pour garder une hiérarchie propres, un sous-dossier "Packages" est réservé aux packages de tests qui provient d'autres projets. Pour pouvoir réimporter facilement les packages, vous devez ajouter et commit les fichiers `.unitypackage` dans le projet.
+  - Plugins est un dossier dédié aux assets externes, packages de systèmes (TextMeshPro, DOTween). Pour garder une hiérarchie propres, un sous-dossier "Packages" est réservé aux packages de tests qui provient d'autres projets. Pour pouvoir réimporter facilement les packages, vous devez ajouter et commit les fichiers `.unitypackage` dans le projet.
 
 Avant d'importer un package, créez un dossier du même nom que le package, comme dans l'exemple ci-dessous :
 ```
