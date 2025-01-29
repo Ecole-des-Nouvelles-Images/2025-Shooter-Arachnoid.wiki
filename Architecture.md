@@ -26,18 +26,19 @@ La communication entre chaque modules se faisant par l'instare d’une **interfa
 - Collectibles
   - Monnaie
   - Buff / effets de collectible
-- Station de réparation
-- Armurerie
-  - onglet changement de skin / personnalisation
-  - onglet déblocage et amélioration
-- Ruche
-  - Spawner
 - Ennemis
   - Arachnobot
   - Dronebot
   - Cannonbot
   - Spybot
-- Porte Finale
+- Labyrinthe
+  - Porte Finale
+  - Station de réparation
+  - Armurerie
+    - onglet changement de skin / personnalisation
+    - onglet déblocage et amélioration
+  - Ruche
+    - Spawner
 - UI - HUD
 - UI - Menu principale
 - UI - World Space
