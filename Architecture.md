@@ -45,3 +45,6 @@ La communication entre chaque modules se faisant par l'instare d’une **interfa
 
 Ces modules sont basés sur le behavior suivant:
 https://excalidraw.com/#room=6efdd241d7419fb50ccb,ZETDdntHPe5g4nacmhwHOQ
+
+Lien pour organiser les dialogue entre modules:
+https://excalidraw.com/#json=eaBHXD15i9oI9bKYONYJq,4MdXePyXCbyAfQXZvbxygw
