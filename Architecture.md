@@ -19,7 +19,7 @@ Le but étant de faciliter l’intervention de plusieurs programmeurs sur le pro
 La communication entre chaque modules se faisant par l'instare d’une **interface** ou d’un **événement**.
 
 ## Les modules (non fixés)
-
+- GameManager
 - Robot
   - Armes
   - Déplacements
