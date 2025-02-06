@@ -1,7 +1,7 @@
 # Contrôles
 
 Joystick gauche:
-- déplacement du joueur.
+- Déplacement du joueur (2D).
 
 Joystick droit :
 
