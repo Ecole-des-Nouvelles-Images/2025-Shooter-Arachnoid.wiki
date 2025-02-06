@@ -2,6 +2,8 @@
 
 ## Niveaux / étages
 
+- déplacer
+- combattre
 - libérer / nettoyer / compléter
 
 ## Combat
