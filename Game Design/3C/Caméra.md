@@ -1,5 +1,7 @@
 # Caméra
 
+Nous voulons une caméra en top-down, avec un angle à 50°. Le personnage sera constamment positionné au centre de la caméra, lors des mouvements, la caméra bougera pour que le joueur obtienne une meilleurs vision de ce qui se trouve sur le chemin.
+
 ## CinemachineCamera
 
 ![ScreenShotCamera_01](https://github.com/user-attachments/assets/c9990b6c-6b74-4be3-adcd-351f03f6a526)
