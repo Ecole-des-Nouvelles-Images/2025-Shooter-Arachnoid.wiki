@@ -10,3 +10,5 @@ Il peut tirer à l’aide d’armes équipées sur ses bras mécaniques.
 Le robot a des améliorations visibles, les dégâts qui subit endommagent aussi le visuel du robot. 
 
 ![ScreenshotReference_03](https://github.com/user-attachments/assets/5f5b63f9-44ed-40cd-83d0-b0905389dcfe)
+
+Le robot peut être de trois archétype différents, et personnalisable avec des _skin_.
