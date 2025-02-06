@@ -12,6 +12,7 @@
 - déplacer
 - blessé / être blessé
 - détruire / être détruit
+- collecter
 
 
 ## Personnalisation et amélioration
