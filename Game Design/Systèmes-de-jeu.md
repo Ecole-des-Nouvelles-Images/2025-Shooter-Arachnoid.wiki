@@ -8,7 +8,7 @@
 
 - tirer
 - déplacer
-- blessé et être blessé
+- blessé / être blessé
 - détruire / être détruit
 
 
