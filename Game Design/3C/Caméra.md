@@ -1,6 +1,14 @@
 # Caméra
 
-Nous voulons une caméra en top-down, avec un angle à 50°. Le personnage sera constamment positionné au centre de la caméra, lors des mouvements, la caméra bougera pour que le joueur obtienne une meilleurs vision de ce qui se trouve sur le chemin.
+Nous voulons une caméra en top-down, avec un angle à 50°. 
+
+La caméra suivra le robot. Quand le robot est immobile, il est au centre de la caméra. Lors des déplacement, la caméra sera légèrement décalé, de sorte que le joueur obtienne une meilleurs vision de ce qui se trouve dans la direction dans laquelle il se dirige.
+
+Quand le robot subis des dégâts, un léger tremblement de caméra s'effectuera.
+
+Lors de la destruction du robot, un zoom sera fait sur lui pour une meilleurs vision de son animation.
+
+[Si un niveau de monte charge est ajouté au projet, prévoir un effet d'amorce pour une élévation.]
 
 ## CinemachineCamera
 
