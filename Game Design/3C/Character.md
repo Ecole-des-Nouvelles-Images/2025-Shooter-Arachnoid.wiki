@@ -11,4 +11,4 @@ Le robot a des améliorations visibles, les dégâts qui subit endommagent aussi
 
 ![ScreenshotReference_03](https://github.com/user-attachments/assets/5f5b63f9-44ed-40cd-83d0-b0905389dcfe)
 
-Le robot peut être de trois archétype différents, et personnalisable avec des _skin_.
+Le robot peut être de trois archétype différents, et est personnalisable avec des _skin_.
