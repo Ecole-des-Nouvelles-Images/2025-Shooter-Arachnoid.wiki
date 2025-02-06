@@ -10,6 +10,10 @@ Lors de la destruction du robot, un zoom sera fait sur lui pour une meilleurs vi
 
 [Si un niveau de monte charge est ajouté au projet, prévoir un effet d'amorce pour une élévation.]
 
+
+![ScreenshotReference_02](https://github.com/user-attachments/assets/fb547aed-83d7-4470-83b2-ec6916c75f70)
+![ScreenshotReference_01](https://github.com/user-attachments/assets/8c08c2c5-e535-4f7e-864a-c4476774acb0)
+
 ## CinemachineCamera
 
 ![ScreenShotCamera_01](https://github.com/user-attachments/assets/c9990b6c-6b74-4be3-adcd-351f03f6a526)
