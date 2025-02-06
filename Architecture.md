@@ -25,7 +25,6 @@ La communication entre chaque modules se faisant par l'instare d’une **interfa
   - Déplacements
 - Collectibles
   - Monnaie
-  - Buff / effets de collectible
 - Ennemis
   - Arachnobot
   - Dronebot
