@@ -36,8 +36,8 @@ La communication entre chaque modules se faisant par l'instare d’une **interfa
   - Armurerie
     - onglet changement de skin / personnalisation
     - onglet déblocage et amélioration
-  - Ruche
-    - Spawner
+  - Noyaux de contrôle/Centres de commande
+    - Ruche/Spawner
 - UI - HUD
 - UI - Menu principale
 - UI - World Space
