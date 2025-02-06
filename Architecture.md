@@ -46,4 +46,4 @@ Ces modules sont basés sur le behavior suivant:
 https://excalidraw.com/#room=6efdd241d7419fb50ccb,ZETDdntHPe5g4nacmhwHOQ
 
 Lien pour organiser les dialogue entre modules:
-https://excalidraw.com/#json=eaBHXD15i9oI9bKYONYJq,4MdXePyXCbyAfQXZvbxygw
+https://excalidraw.com/#room=3fe6d89273733ecfe71d,SiRzB7XJqJ6tGN5lkgszww
