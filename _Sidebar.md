@@ -20,11 +20,11 @@
     -   #### [Character](Character)
     -   #### [Contrôles](Contrôles)
 
-- ### Systèmes de jeu
+- ### [[Systèmes de jeu]]
   
   #### 
   
-- ### Boucle de Jeu
+- ### [[Boucle de Jeu]]
   
   #### 
 
