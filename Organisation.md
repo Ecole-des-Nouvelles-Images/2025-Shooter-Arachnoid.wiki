@@ -57,34 +57,37 @@ Sur le moindre conflits, préférez **toujours** demander à un dev. de les insp
     - Audio Mixers : `Mix_`
     - Sprites (UI et autres) : `SPR_`
     - Font asset : `Font_`
-    - Render pipeline settings : `RP_` (+ `_Asset` ou `_Renderer`)
-    - Lighting settings : `Light_` ou `Lightmapper_` (+ `_Settings`)
+    - Render pipeline settings : `RP_` + `_Asset` ou `_Renderer` (exemple: `RP_HighFidelity_Asset`)
+    - Lighting settings : `LightSettings_` ou `Lightmapper_` + Nom de la scène ou niveau de qualité (exemple: `Lightmapper_HighRes` ou `LightSettings_Game`)
 
 ## Les scènes
   - Les scènes sont les seules assets qui ne sont pas nommées de la même façon : les scènes de production auront un nom unique, sans affixes.
-Un sous-dossiers _**Dev**_ accueillera toutes scènes prototypes. Ces scènes de _"test"_ doivent rester dans ce sous-dossier et être nommées comme suit : `dev-nomDeLaScène-prénom`.
+Un sous-dossiers `/Dev` accueillera toutes scènes prototypes. Ces scènes de _"test"_ doivent rester dans ce sous-dossier et être nommées comme suit : `dev-nomDeLaScène-prénom`.
 
 ## Les prefabs
   - Si vous avez besoin de modifier un prefab mais que vous n'êtes pas sûr si quelqu'un travaille dessus où l'a déjà modifié,
-choisissez la prudence et faites une copie du prefab en rajoutant le suffixe `__CopyPrénom_` comme dans l'exemple suivant : `P_Player_CopyCharlie`.
+choisissez la prudence et faites une copie du prefab en rajoutant le suffixe `_CopyPrénom` comme dans l'exemple suivant : `P_Player_CopyCharlie`.
 
 ## Plugins
-  - Plugins est un dossier dédié aux assets externes et packages de systèmes (TextMeshPro, DOTween). Pour garder une hiérarchie propre, un sous-dossier "Packages" est réservé aux packages de tests qui proviennent d'autres projets. Pour pouvoir réimporter facilement les packages, vous devez ajouter et commit les fichiers `.unitypackage` dans le projet mais **il ne faut pas push ces assets** afin d'éviter d'alourdir le projet.
+  - `/Plugins` est un dossier dédié aux assets externes et packages de systèmes (TextMeshPro, DOTween). Pour garder une hiérarchie propre, un sous-dossier "Packages" est réservé aux packages de tests qui proviennent d'autres projets. Les assets conçues pour s'exporter doivent être rassemblée dans un sous-dossier avec un nom clair afin de ne pas polluer la hiérarchie principale.
+Pour pouvoir réimporter facilement les packages, vous devez ajouter et commit les fichiers `.unitypackage` dans le projet mais **il faut éviter de push les sous-dossiers en questions** afin d'éviter d'alourdir le projet.
 
-Avant d'importer un package, créez un dossier du même nom que le package, comme dans l'exemple ci-dessous :
+Voici un exemple de ce à quoi ressemble votre dossier `/plugins` quand vous créez votre propre *package* :
 ```
 // Dans le projet
 Plugins
 + Packages
-| - monPackage.unitypackage
-| + MonPackage/ (dossier)
+| - monPackage.unitypackage      <-- à commit et push
+| + MonPackage/ (dossier)        <-- à ajouter dans le .gitignore (ou discard si vous êtes sûr)
 | | -- ... (assets du packages)
 ```
-Ensuite, ajoutez ce dossier dans le `.gitignore`. Dans les premières lignes, chercher la mention `## Ajouter les dossiers des Packages ici ##` et à la suite, rajouter le nom du dossier à exclure, comme dans cet exemple : 
+Pour ajouter ce dossier dans le `.gitignore`, repérez dans les premières lignes et cherchez la mention `## Ajouter les dossiers des Packages ici ##` et à la suite, rajouter le nom du dossier à exclure, comme dans cet exemple : 
 ```
 // Dans le .gitignore
 ...
 
 ## Ajouter les dossiers des Packages ici ##
-/Plugins/Packages/MonPackage/
+/Plugins/Packages/Package_A/
+/Plugins/Packages/Package_B/
+/Plugins/Packages/MonPackage/  <-- Rajoutez la ligne
 ```
