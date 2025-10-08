@@ -1,7 +1,9 @@
 Cette page regroupe les informations sur l'organisation générale du projet sur Unity.
 
 Nous travaillons donc sur la version :
-### Unity 6 (6000.0.34f1)
+### Unity 6 (6000.0.58f2)
+> [!CAUTION]
+> <span style="color:darkred">Cette version suit une faille de sécurité. Ne pas confondre avec la version **6000.0.58f1**</span>
 
 ## Structure du projet :
 
@@ -10,13 +12,16 @@ Respectez la structure des dossiers en place pour toutes les assets ou posez la 
 ```
 Assets
   +- Art
-  |   +-- Materials
-  |   +-- Meshes
-  |   +-- Textures
-  |   +-- UI
+  |   +-- Actors      // Les entités de jeux
+  |   +-- Environment // Décors et niveaux
+  |   +-- Generic     // Matériaux et ressources communes
+  |   +-- UI          // Sprites, icones, polices de caractères, etc...
   +- Audio
   |   +-- Ambiance
   |   +-- SFX
+  +- Code
+  |   +-- Scripts
+  |   +-- Shaders
   +- Plugins
   |   +-- Packages
   +- Prefabs
@@ -24,9 +29,6 @@ Assets
   |   +-- Fonts
   +- Scene
   |   +-- Dev
-  +- Code
-  |   +-- Scripts
-  |   +-- Shaders
   +- Settings
 ```
 Quelques conseils et méthodes à suivre pour réduire au maximum les risques de conflits :
